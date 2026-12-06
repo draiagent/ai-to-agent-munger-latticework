@@ -28,21 +28,25 @@
 | 07 | [AI Coach 總結](assets/cards/07.png) |
 | 08 | [多元思維接單決策（四步 VAC）](assets/cards/08.png) |
 
-![01 多元思維](assets/cards/01.png)
+<p align="center">
+  <img src="assets/cards/01.png" alt="01 多元思維" width="49%">
+  <img src="assets/cards/02.png" alt="02 芒格的多元思維模型" width="49%">
+</p>
 
-![02 芒格的多元思維模型](assets/cards/02.png)
+<p align="center">
+  <img src="assets/cards/03.png" alt="03 邊際分析" width="49%">
+  <img src="assets/cards/04.png" alt="04 產能與機會成本" width="49%">
+</p>
 
-![03 邊際分析](assets/cards/03.png)
+<p align="center">
+  <img src="assets/cards/05.png" alt="05 逆向思維" width="49%">
+  <img src="assets/cards/06.png" alt="06 綜合判斷" width="49%">
+</p>
 
-![04 產能與機會成本](assets/cards/04.png)
-
-![05 逆向思維](assets/cards/05.png)
-
-![06 綜合判斷](assets/cards/06.png)
-
-![07 AI Coach 總結](assets/cards/07.png)
-
-![08 多元思維接單決策（四步 VAC）](assets/cards/08.png)
+<p align="center">
+  <img src="assets/cards/07.png" alt="07 AI Coach 總結" width="49%">
+  <img src="assets/cards/08.png" alt="08 多元思維接單決策（四步 VAC）" width="49%">
+</p>
 
 ## 延伸閱讀
 
